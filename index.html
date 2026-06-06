@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        SmartPark UX Research Project
+    </title>
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- NAVBAR -->
+    <!-- ===================================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            🚗 SmartPark
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#problem">
+                    Problem
+                </a>
+            </li>
+
+            <li>
+                <a href="#personas">
+                    Personas
+                </a>
+            </li>
+
+            <li>
+                <a href="#empathy">
+                    Empathy Map
+                </a>
+            </li>
+
+            <li>
+                <a href="#insights">
+                    Insights
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="nav-actions">
+
+            <!-- Dark Mode -->
+
+            <button id="themeToggle"
+                    class="theme-btn">
+
+                <i class="fas fa-moon"></i>
+
+            </button>
+
+            <!-- Mobile Menu -->
+
+            <button id="menuBtn"
+                    class="menu-btn">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- ===================================== -->
+    <!-- HERO SECTION -->
+    <!-- ===================================== -->
+
+    <header class="hero"
+            id="home">
+
+        <!-- Left Side -->
+
+        <div class="hero-content">
+
+            <span class="tag">
+
+                UX Research Internship Project
+
+            </span>
+
+            <h1>
+
+                Understanding Urban Parking Challenges
+
+            </h1>
+
+            <p>
+
+                A Human-Centered Design approach
+                to identify user pain points,
+                frustrations, emotions and
+                opportunities for creating
+                smarter parking experiences
+                in modern cities.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <!-- Explore Research -->
+
+                <button id="exploreBtn"
+                        class="primary-btn">
+
+                    Explore Research
+
+                </button>
+
+                <!-- FIXED VERSION -->
+
+                <a href="#personas"
+                   class="secondary-btn">
+
+                    View Personas
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="hero-image">
+
+            <div class="floating-card">
+
+                <i class="fas fa-car"></i>
+
+                <h3>
+
+                    Parking Search Time
+
+                </h3>
+
+                <span>
+
+                    20+ Minutes
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ===================================== -->
+    <!-- STATS SECTION -->
+    <!-- ===================================== -->
+
+    <section class="stats-section">
+
+        <div class="stat-card">
+
+            <h2 class="counter"
+                data-target="3">
+
+                0
+
+            </h2>
+
+            <p>
+
+                User Personas
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter"
+                data-target="4">
+
+                0
+
+            </h2>
+
+            <p>
+
+                Empathy Categories
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter"
+                data-target="85">
+
+                0
+
+            </h2>
+
+            <p>
+
+                Satisfaction Goal (%)
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter"
+                data-target="100">
+
+                0
+
+            </h2>
+
+            <p>
+
+                Research Completion (%)
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- PROBLEM STATEMENT -->
+    <!-- ===================================== -->
+
+    <section class="section"
+             id="problem">
+
+        <div class="section-title">
+
+            <h2>
+
+                Problem Statement
+
+            </h2>
+
+            <p>
+
+                Why is parking still one of
+                the most frustrating urban
+                experiences today?
+
+            </p>
+
+        </div>
+
+        <div class="problem-card reveal">
+
+            <i class="fas fa-triangle-exclamation"></i>
+
+            <h3>
+
+                Difficulty Finding Parking in Cities
+
+            </h3>
+
+            <p>
+
+                Urban commuters often spend
+                excessive time searching for
+                available parking spaces.
+                This results in traffic congestion,
+                wasted fuel, increased stress,
+                delays, and reduced productivity.
+
+                Current parking systems lack
+                accurate real-time availability
+                and intelligent navigation support.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- USER PERSONAS -->
+    <!-- ===================================== -->
+
+    <section class="section"
+             id="personas">
+
+        <div class="section-title">
+
+            <h2>
+
+                User Personas
+
+            </h2>
+
+            <p>
+
+                Understanding the different
+                user groups affected by
+                parking problems.
+
+            </p>
+
+        </div>
+
+        <!-- Search -->
+
+        <div class="search-container">
+
+            <input type="text"
+                   id="personaSearch"
+                   placeholder="Search persona by name or profession...">
+
+        </div>
+
+        <div class="persona-grid">
+
+            <!-- Persona 1 -->
+
+            <div class="persona-card reveal">
+
+                <div class="persona-header">
+
+                    <div class="avatar">
+
+                        👨‍💼
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+
+                            Rahul Sharma
+
+                        </h3>
+
+                        <span>
+
+                            Office Employee
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="persona-content">
+
+                    <p>
+
+                        Daily commuter who
+                        drives to work and
+                        values punctuality
+                        and convenience.
+
+                    </p>
+
+                    <button class="expand-btn">
+
+                        View Details
+
+                    </button>
+
+                    <div class="persona-details">
+
+                        <ul>
+
+                            <li>
+                                Age: 29
+                            </li>
+
+                            <li>
+                                Location: Delhi NCR
+                            </li>
+
+                            <li>
+                                Goal: Reach office on time
+                            </li>
+
+                            <li>
+                                Pain Point:
+                                Wastes 30 minutes
+                                searching for parking
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Persona 2 -->
+
+            <div class="persona-card reveal">
+
+                <div class="persona-header">
+
+                    <div class="avatar">
+
+                        👩‍👧
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+
+                            Priya Mehta
+
+                        </h3>
+
+                        <span>
+
+                            Working Mother
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="persona-content">
+
+                    <p>
+
+                        Needs secure and
+                        convenient parking
+                        near offices,
+                        schools and malls.
+
+                    </p>
+
+                    <button class="expand-btn">
+
+                        View Details
+
+                    </button>
+
+                    <div class="persona-details">
+
+                        <ul>
+
+                            <li>
+                                Age: 35
+                            </li>
+
+                            <li>
+                                Working Professional
+                            </li>
+
+                            <li>
+                                Goal:
+                                Family Convenience
+                            </li>
+
+                            <li>
+                                Pain Point:
+                                Overcrowded parking lots
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+                        <!-- Persona 3 -->
+
+            <div class="persona-card reveal">
+
+                <div class="persona-header">
+
+                    <div class="avatar">
+
+                        🚚
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+
+                            Amit Verma
+
+                        </h3>
+
+                        <span>
+
+                            Delivery Executive
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="persona-content">
+
+                    <p>
+
+                        Makes multiple deliveries
+                        every day and depends on
+                        quick parking access to
+                        maintain delivery speed.
+
+                    </p>
+
+                    <button class="expand-btn">
+
+                        View Details
+
+                    </button>
+
+                    <div class="persona-details">
+
+                        <ul>
+
+                            <li>
+                                Age: 27
+                            </li>
+
+                            <li>
+                                10+ Deliveries Daily
+                            </li>
+
+                            <li>
+                                Goal:
+                                Faster Deliveries
+                            </li>
+
+                            <li>
+                                Pain Point:
+                                Parking delays affect ratings
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- EMPATHY MAP -->
+    <!-- ===================================== -->
+
+    <section class="section"
+             id="empathy">
+
+        <div class="section-title">
+
+            <h2>
+
+                Empathy Map
+
+            </h2>
+
+            <p>
+
+                Understanding what users
+                say, think, do and feel.
+
+            </p>
+
+        </div>
+
+        <div class="empathy-grid">
+
+            <!-- Says -->
+
+            <div class="empathy-box says reveal">
+
+                <h3>
+
+                    💬 Says
+
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Parking is always full.
+                    </li>
+
+                    <li>
+                        I am getting late.
+                    </li>
+
+                    <li>
+                        There must be a better way.
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Thinks -->
+
+            <div class="empathy-box thinks reveal">
+
+                <h3>
+
+                    🤔 Thinks
+
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Will I find parking nearby?
+                    </li>
+
+                    <li>
+                        How much time will I waste?
+                    </li>
+
+                    <li>
+                        I hope I don't miss my meeting.
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Does -->
+
+            <div class="empathy-box does reveal">
+
+                <h3>
+
+                    🚗 Does
+
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Drives around repeatedly.
+                    </li>
+
+                    <li>
+                        Uses navigation apps.
+                    </li>
+
+                    <li>
+                        Calls friends or colleagues.
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Feels -->
+
+            <div class="empathy-box feels reveal">
+
+                <h3>
+
+                    😩 Feels
+
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Frustrated
+                    </li>
+
+                    <li>
+                        Stressed
+                    </li>
+
+                    <li>
+                        Anxious
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- RESEARCH INSIGHTS -->
+    <!-- ===================================== -->
+
+    <section class="section"
+             id="insights">
+
+        <div class="section-title">
+
+            <h2>
+
+                Research Insights
+
+            </h2>
+
+            <p>
+
+                Key findings gathered from
+                user research and empathy analysis.
+
+            </p>
+
+        </div>
+
+        <div class="insights-grid">
+
+            <!-- Insight 1 -->
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-clock"></i>
+
+                <h3>
+
+                    Time Loss
+
+                </h3>
+
+                <p>
+
+                    Users spend
+                    15–30 minutes
+                    searching for parking.
+
+                </p>
+
+            </div>
+
+            <!-- Insight 2 -->
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-gas-pump"></i>
+
+                <h3>
+
+                    Fuel Waste
+
+                </h3>
+
+                <p>
+
+                    Additional driving
+                    increases fuel consumption.
+
+                </p>
+
+            </div>
+
+            <!-- Insight 3 -->
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-face-frown"></i>
+
+                <h3>
+
+                    Stress
+
+                </h3>
+
+                <p>
+
+                    Parking uncertainty
+                    creates anxiety and frustration.
+
+                </p>
+
+            </div>
+
+            <!-- Insight 4 -->
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-map-location-dot"></i>
+
+                <h3>
+
+                    Need
+
+                </h3>
+
+                <p>
+
+                    Users require real-time
+                    parking availability information.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- RESEARCH DASHBOARD -->
+    <!-- ===================================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Research Summary
+
+            </h2>
+
+            <p>
+
+                Major pain points identified
+                during user research.
+
+            </p>
+
+        </div>
+
+        <div class="insights-grid">
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-hourglass-half"></i>
+
+                <h3>
+
+                    85%
+
+                </h3>
+
+                <p>
+
+                    Users reported wasting time
+                    finding parking.
+
+                </p>
+
+            </div>
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-face-tired"></i>
+
+                <h3>
+
+                    78%
+
+                </h3>
+
+                <p>
+
+                    Users experienced stress
+                    during parking searches.
+
+                </p>
+
+            </div>
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-car-side"></i>
+
+                <h3>
+
+                    70%
+
+                </h3>
+
+                <p>
+
+                    Users drove extra distance
+                    while searching.
+
+                </p>
+
+            </div>
+
+            <div class="insight-card reveal">
+
+                <i class="fas fa-route"></i>
+
+                <h3>
+
+                    62%
+
+                </h3>
+
+                <p>
+
+                    Users reported traffic
+                    congestion issues.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- PROGRESS BAR -->
+    <!-- ===================================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Research Progress
+
+            </h2>
+
+        </div>
+
+        <div class="progress-wrapper">
+
+            <div class="progress-label">
+
+                Project Completion
+
+                <span>
+
+                    100%
+
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- SCROLL TO TOP BUTTON -->
+    <!-- ===================================== -->
+
+    <button id="scrollTopBtn">
+
+        <i class="fas fa-arrow-up"></i>
+
+    </button>
+
+    <!-- ===================================== -->
+    <!-- FOOTER -->
+    <!-- ===================================== -->
+
+    <footer>
+
+        <h2>
+
+            SmartPark UX Research Project
+
+        </h2>
+
+        <p>
+
+            Human-Centered Design •
+            User Personas •
+            Empathy Mapping •
+            UX Research
+
+        </p>
+
+        <p>
+
+            Internship Showcase Project © 2026
+
+        </p>
+
+    </footer>
+
+    <!-- Main JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
